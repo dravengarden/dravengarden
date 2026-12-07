@@ -26,15 +26,15 @@ Anything that can be automated with AI should be — so people are free for the 
 ### Languages I use
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,go,python,ts,js,dart,kotlin,swift&perline=8&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=rust,go,python,ts,js,dart,kotlin,swift&perline=8&theme=light" alt="Rust, Go, Python, TypeScript, JavaScript, Dart, Kotlin, and Swift" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cgo%2Cpython%2Cts%2Cjs%2Cdart%2Ckotlin%2Cswift&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=rust%2Cgo%2Cpython%2Cts%2Cjs%2Cdart%2Ckotlin%2Cswift&perline=8&theme=light" alt="Rust, Go, Python, TypeScript, JavaScript, Dart, Kotlin, and Swift" />
 </picture>
 
 ### Tools & technologies
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes,grafana,prometheus,postgres,nix,tauri,react,flutter&perline=8&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=kubernetes,grafana,prometheus,postgres,nix,tauri,react,flutter&perline=8&theme=light" alt="Kubernetes, Grafana, Prometheus, PostgreSQL, NixOS, Tauri, React, and Flutter" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes%2Cgrafana%2Cprometheus%2Cpostgres%2Cnix%2Ctauri%2Creact%2Cflutter&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=kubernetes%2Cgrafana%2Cprometheus%2Cpostgres%2Cnix%2Ctauri%2Creact%2Cflutter&perline=8&theme=light" alt="Kubernetes, Grafana, Prometheus, PostgreSQL, NixOS, Tauri, React, and Flutter" />
 </picture>
 
 <br />
