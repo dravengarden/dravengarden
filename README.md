@@ -10,7 +10,7 @@
 > *"Doing more and more with less and less until eventually you can do everything with nothing."*
 > — R. Buckminster Fuller
 
-I build AI agents and automation so that a handful of people — sometimes just one — can ship what used to take a whole team.
+Anything that can be automated with AI should be — so people are free for the work only people can do.
 
 [**draven.garden**](https://draven.garden) · [dravengarden@gmail.com](mailto:dravengarden@gmail.com)
 
