@@ -1,58 +1,64 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Draven Garden" width="900" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.webp" />
+  <img src="./assets/banner-light.webp" alt="A crew of little square robots on a pirate ship doing alchemy experiments while sailing" width="900" />
+</picture>
 
-# Hi, I'm Draven 👋
+# Hi, I'm Draven
 
-Broad technical interests, continuous learning, and putting knowledge into practice.
+> *"Doing more and more with less and less until eventually you can do everything with nothing."*
+> — R. Buckminster Fuller
+
+I build AI agents and automation so that a handful of people — sometimes just one — can ship what used to take a whole team.
+
+[**draven.garden**](https://draven.garden) · [dravengarden@gmail.com](mailto:dravengarden@gmail.com)
 
 </div>
 
-## ⚡ About me
+## <img src="./assets/robots/bip.svg" alt="" width="32" /> About me
 
 - Full-stack engineer, using whatever tools it takes to solve problems.
 - Enjoy building software.
 
-## 🛠️ Technologies
+## <img src="./assets/robots/patch.svg" alt="" width="32" /> Technologies
 
 ### Languages I use
 
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,go,python,ts,js,dart,kotlin,swift&perline=8" alt="Rust, Go, Python, TypeScript, JavaScript, Dart, Kotlin, and Swift" />
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,go,python,ts,js,dart,kotlin,swift&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=rust,go,python,ts,js,dart,kotlin,swift&perline=8&theme=light" alt="Rust, Go, Python, TypeScript, JavaScript, Dart, Kotlin, and Swift" />
+</picture>
 
 ### Tools & technologies
 
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kubernetes,grafana,prometheus,postgres,nix,tauri,react,flutter&perline=8" alt="Kubernetes, Grafana, Prometheus, PostgreSQL, NixOS, Tauri, React, and Flutter" />
-  </a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes,grafana,prometheus,postgres,nix,tauri,react,flutter&perline=8&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=kubernetes,grafana,prometheus,postgres,nix,tauri,react,flutter&perline=8&theme=light" alt="Kubernetes, Grafana, Prometheus, PostgreSQL, NixOS, Tauri, React, and Flutter" />
+</picture>
 
-<p>
-  <img src="./assets/argo-cd-badge.svg" alt="Argo CD" />
-  <img src="https://img.shields.io/badge/React%20Native-20232a?style=for-the-badge&logo=react&logoColor=61dafb" alt="React Native" />
-  <img src="https://img.shields.io/badge/ClickHouse-ffcc01?style=for-the-badge&logo=clickhouse&logoColor=111827" alt="ClickHouse" />
-  <img src="https://img.shields.io/badge/DuckDB-fff000?style=for-the-badge&logo=duckdb&logoColor=111827" alt="DuckDB" />
-  <img src="https://img.shields.io/badge/Claude%20Code-d97757?style=for-the-badge&logo=claudecode&logoColor=ffffff" alt="Claude Code" />
-  <img src="./assets/codex-badge.svg" alt="Codex" />
-  <img src="https://img.shields.io/badge/DeepSeek%20Harness-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=ffffff" alt="DeepSeek Harness" />
-  <img src="https://img.shields.io/badge/Grok%20Build-111827?style=for-the-badge" alt="Grok Build" />
-</p>
+<br />
+<br />
 
-## 📚 Currently learning
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <img src="./assets/stack-light.svg" alt="Argo CD, React Native, ClickHouse, DuckDB, Claude Code, Codex, DeepSeek Harness, and Grok Build" />
+</picture>
+
+## <img src="./assets/robots/lumen.svg" alt="" width="32" /> Currently learning
 
 - Quantitative trading systems
 - LLMs and agent harnesses for automation
 
-## 📫 Find me
+## <img src="./assets/robots/scout.svg" alt="" width="32" /> Find me
 
+- Garden: [draven.garden](https://draven.garden) — books, writing and daily tech notes
 - Email: [dravengarden@gmail.com](mailto:dravengarden@gmail.com)
 
 <div align="center">
 
-<sub>Build thoughtfully. Keep learning. 🌱</sub>
+<img src="./assets/robots/bud.svg" alt="" width="44" />
+
+<sub>Build thoughtfully. Keep learning.</sub>
 
 </div>
