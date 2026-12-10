@@ -165,7 +165,7 @@ def build(mode):
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
            f'aria-label="My past: Rust, Go, Python, TypeScript, JavaScript, Dart, Kotlin, Swift, Kubernetes, Grafana, '
            f'Prometheus, PostgreSQL, Nix, Tauri, React, Flutter, Argo CD, ClickHouse and DuckDB. Me, now: three robots with '
-           f'Claude, Codex and Gemini antennas talk through a real-world problem: what does it really need, measure it, build our own if nothing fits.">',
+           f'Claude, Codex and Gemini antennas talk through a real-world problem: find the real need, let data decide, combine or build.">',
            '<defs><filter id="past" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" '
            'values="0.788 0.269 0.066 0 0 0.122 0.890 0.059 0 0 0.095 0.187 0.696 0 0 0 0 0 1 0"/></filter></defs>',
            '<style>.eye{transform-box:fill-box;transform-origin:center;animation:blink 5.5s infinite}'
@@ -202,16 +202,16 @@ def build(mode):
     logos = {n: inner_svg(f"{DL}/{n}-color.svg") for n in ("claude", "codex", "gemini")}
     out.append(text("me, now", 820, 70, c["ink"], size=34, anchor="middle"))
     out.append(problem_card(560, 244, c, rot=-6))
-    out.append(bubble(734, 146, 34, 740, 188, c, "what does it really need?"))
-    out.append(bubble(900, 96, 34, 866, 176, c, "measure it, don't guess"))
-    out.append(bubble(1040, 150, 34, 990, 192, c, "nothing fits? build our own!"))
+    out.append(bubble(734, 146, 34, 740, 188, c, "find the real need"))
+    out.append(bubble(900, 96, 34, 866, 176, c, "let data decide"))
+    out.append(bubble(1040, 150, 34, 990, 192, c, "combine or build"))
     out.append(robot(730, 252, -5, c, logos["claude"], look=-3))
     out.append(robot(850, 240, 2, c, logos["codex"], look=-3).replace('class="eye"', 'class="eye eye2"'))
     out.append(robot(970, 254, 6, c, logos["gemini"], look=-3).replace('class="eye"', 'class="eye eye3"'))
-    out.append(magnifier(684, 304, c, rot=-35))
+    out.append(magnifier(652, 280, c, rot=-35))
     out.append(chart(829, 288, c))
     out.append(wrench(1016, 304, c, scale=1.7, rot=35))
-    out.append(text("always learning with AI, never boxed in by what I knew before", 820, 384, c["muted"], size=24, anchor="middle"))
+    out.append(text("not limited by past tech, always exploring the best with AI", 820, 384, c["muted"], size=24, anchor="middle"))
 
     out.append("</svg>\n")
     return "".join(out)

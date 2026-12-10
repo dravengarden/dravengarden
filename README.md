@@ -25,7 +25,7 @@ Anything that can be automated with AI should be — so people are free for the 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/technologies-dark.svg" />
-  <img src="./assets/technologies-light.svg" alt="My past: Rust, Go, Python, TypeScript, JavaScript, Dart, Kotlin, Swift, Kubernetes, Grafana, Prometheus, PostgreSQL, Nix, Tauri, React, Flutter, Argo CD, ClickHouse and DuckDB. Me, now: Claude Code, Codex and Gemini talk through a real-world problem — what does it really need, measure it, don't guess, and if nothing fits, build our own. Always learning with AI, never boxed in by what I knew before." width="100%" />
+  <img src="./assets/technologies-light.svg" alt="My past: Rust, Go, Python, TypeScript, JavaScript, Dart, Kotlin, Swift, Kubernetes, Grafana, Prometheus, PostgreSQL, Nix, Tauri, React, Flutter, Argo CD, ClickHouse and DuckDB. Me, now: Claude Code, Codex and Gemini talk through a real-world problem — find the real need, let data decide, combine or build. Not limited by past tech, always exploring the best with AI." width="100%" />
 </picture>
 
 ## <img src="./assets/robots/lumen.svg" alt="" width="32" /> Currently learning
