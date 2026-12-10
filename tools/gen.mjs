@@ -3,7 +3,6 @@
 //        node gen.mjs <garden>/src/design/robots.ts text.json <outDir>
 // Robots and fonts come from the Garden repo (dravengarden/garden).
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { TOOLS } from "./texts.mjs";
 
 const [robotsPath, textPath, out] = process.argv.slice(2);
 const R = await import(robotsPath);
@@ -51,20 +50,6 @@ ${art}
 `;
 }
 
-function stack(mode) {
-  const c = THEME[mode];
-  const W = 640, H = 34, gap = 10;
-  let x = 0, y = 0;
-  const chips = TOOLS.map(([name, dot]) => {
-    const w = T[`chip:${name}`].w + 46;
-    if (x + w > W) { x = 0; y += H + gap; }
-    const g = `<g transform="translate(${x} ${y})"><rect x="1" y="1" width="${w - 2}" height="${H - 2}" rx="${(H - 2) / 2}" fill="${c.surface}" stroke="${c.line}" stroke-width="1.5"/><circle cx="19" cy="${H / 2}" r="5" fill="${dot}"/>${text(`chip:${name}`, 32, 22.4, c.ink)}</g>`;
-    x += w + gap;
-    return g;
-  });
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${y + H}" viewBox="0 0 ${W} ${y + H}" role="img" aria-label="${TOOLS.map(([n]) => n).join(", ")}">${chips.join("")}</svg>\n`;
-}
-
 const icon = (inner) =>
   inner
     .replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ')
@@ -77,7 +62,4 @@ const ICONS = {
   scout: R.castSvg("scout", 64),
   bud: R.castSvg("bud", 64),
 };
-for (const mode of ["light", "dark"]) {
-  writeFileSync(`${out}/stack-${mode}.svg`, stack(mode));
-}
 for (const [k, v] of Object.entries(ICONS)) writeFileSync(`${out}/robots/${k}.svg`, icon(v));

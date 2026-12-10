@@ -23,26 +23,9 @@ Anything that can be automated with AI should be — so people are free for the 
 
 ## <img src="./assets/robots/patch.svg" alt="" width="32" /> Technologies
 
-### Languages I use
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cgo%2Cpython%2Cts%2Cjs%2Cdart%2Ckotlin%2Cswift&perline=8&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=rust%2Cgo%2Cpython%2Cts%2Cjs%2Cdart%2Ckotlin%2Cswift&perline=8&theme=light" alt="Rust, Go, Python, TypeScript, JavaScript, Dart, Kotlin, and Swift" />
-</picture>
-
-### Tools & technologies
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes%2Cgrafana%2Cprometheus%2Cpostgres%2Cnix%2Ctauri%2Creact%2Cflutter&perline=8&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=kubernetes%2Cgrafana%2Cprometheus%2Cpostgres%2Cnix%2Ctauri%2Creact%2Cflutter&perline=8&theme=light" alt="Kubernetes, Grafana, Prometheus, PostgreSQL, NixOS, Tauri, React, and Flutter" />
-</picture>
-
-<br />
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img src="./assets/stack-light.svg" alt="Argo CD, React Native, ClickHouse, DuckDB, Claude Code, Codex, DeepSeek Harness, and Grok Build" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/technologies-dark.svg" />
+  <img src="./assets/technologies-light.svg" alt="My past: Rust, Go, Python, TypeScript, JavaScript, Dart, Kotlin, Swift, Kubernetes, Grafana, Prometheus, PostgreSQL, Nix, Tauri, React, Flutter, Argo CD, ClickHouse and DuckDB. Me, now: Claude Code, Codex and Gemini talk through a real-world problem — what does it really need, measure it, don't guess, and if nothing fits, build our own. Always learning with AI, never boxed in by what I knew before." width="100%" />
 </picture>
 
 ## <img src="./assets/robots/lumen.svg" alt="" width="32" /> Currently learning
