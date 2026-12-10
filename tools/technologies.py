@@ -113,12 +113,23 @@ def bubble(cx, y, h, tail_x, tail_y, c, label):
             f'a{r} {r} 0 0 1 0 -{h}Z" fill="{c["bubble"]}" stroke="{c["stroke"]}" stroke-width="1.8" stroke-linejoin="round"/>')
     return body + text(label, x + w / 2, y + h / 2 + 6.5, c["ink"], size=19, anchor="middle")
 
-def arrow(x1, y1, x2, y2, c):
-    mx = (x1 + x2) / 2
-    return (f'<path d="M{x1} {y1}C{mx} {y1-26} {mx} {y2-26} {x2} {y2}" fill="none" stroke="{c["purple"]}" '
-            f'stroke-width="3" stroke-linecap="round"/>'
-            f'<path d="M{x2-11} {y2-9}L{x2+1} {y2+1}L{x2-13} {y2+4}" fill="none" stroke="{c["purple"]}" '
-            f'stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>')
+def arrow(x1, y1, x2, y2, c, lift=40):
+    """Bold hand-drawn swoosh with a filled head, aimed along the curve's end tangent."""
+    import math
+    c1 = (x1 + (x2 - x1) * .3, y1 - lift)
+    c2 = (x1 + (x2 - x1) * .72, y2 - lift)
+    dx, dy = x2 - c2[0], y2 - c2[1]
+    n = math.hypot(dx, dy); ux, uy = dx / n, dy / n
+    L, Wd = 24, 14
+    bx, by = x2 - ux * L * .55, y2 - uy * L * .55          # body stops inside the head
+    tip = (x2 + ux * L * .45, y2 + uy * L * .45)
+    base = (x2 - ux * L * .55, y2 - uy * L * .55)
+    l = (base[0] - uy * Wd, base[1] + ux * Wd); r = (base[0] + uy * Wd, base[1] - ux * Wd)
+    col = c["purple"]
+    return (f'<path d="M{x1} {y1}C{c1[0]:.1f} {c1[1]:.1f} {c2[0]:.1f} {c2[1]:.1f} {bx:.1f} {by:.1f}" fill="none" '
+            f'stroke="{col}" stroke-width="7" stroke-linecap="round"/>'
+            f'<path d="M{tip[0]:.1f} {tip[1]:.1f}L{l[0]:.1f} {l[1]:.1f}Q{base[0]+ux*4:.1f} {base[1]+uy*4:.1f} {r[0]:.1f} {r[1]:.1f}Z" '
+            f'fill="{col}" stroke="{col}" stroke-width="3" stroke-linejoin="round"/>')
 
 def magnifier(x, y, c, rot=-20):
     return (f'<g transform="rotate({rot} {x} {y})">'
@@ -185,7 +196,7 @@ def build(mode):
     out.append(f'<g filter="url(#past)" opacity="{c["past"]}">{"".join(tiles)}</g>')
     out.append(text("my past", X0 + 168, 70, c["muted"], size=34, anchor="middle"))
 
-    out.append(arrow(424, 262, 494, 262, c))
+    out.append(arrow(420, 268, 526, 256, c))
 
     # ---- ME, NOW: I bring a real problem, the crew talks it through ----
     logos = {n: inner_svg(f"{DL}/{n}-color.svg") for n in ("claude", "codex", "gemini")}
